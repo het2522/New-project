@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agricultural export product details for international buyers.">
+  <title>Product Details | Aurex Global Trade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header scrolled" id="siteHeader">
+    <nav class="navbar">
+      <a href="index.html#hero" class="brand" aria-label="Aurex Global Trade home">
+        <span class="brand-mark">AG</span>
+        <span>Aurex Global</span>
+      </a>
+      <button class="nav-toggle" id="detailNavToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="detailNavLinks">
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#presence">Presence</a>
+        <a href="index.html#products" class="active">Products</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="product-page">
+    <section class="product-detail-hero">
+      <div class="container product-detail-grid">
+        <div class="product-detail-image reveal">
+          <img id="detailImage" src="" alt="">
+        </div>
+        <div class="product-detail-copy reveal">
+          <a class="breadcrumb-link" href="index.html#products">Products</a>
+          <p class="eyebrow" id="detailCategory">Agricultural Export</p>
+          <h1 id="detailName">Product Details</h1>
+          <p id="detailLead"></p>
+          <div class="detail-tags" id="detailTags"></div>
+          <div class="detail-actions">
+            <button class="btn btn-primary" type="button" id="detailInquiryBtn">Inquire Now</button>
+            <a class="btn detail-outline-btn" href="index.html#products">View All Products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section product-info-section">
+      <div class="container product-info-grid">
+        <article class="product-info-card reveal">
+          <p class="eyebrow">Overview</p>
+          <h2>Export-focused supply for global buyers.</h2>
+          <p id="detailOverview"></p>
+        </article>
+        <article class="product-info-card reveal">
+          <p class="eyebrow">Export Specs</p>
+          <ul class="detail-list" id="detailSpecs"></ul>
+        </article>
+        <article class="product-info-card reveal">
+          <p class="eyebrow">Packaging</p>
+          <ul class="detail-list" id="detailPackaging"></ul>
+        </article>
+        <article class="product-info-card reveal">
+          <p class="eyebrow">Applications</p>
+          <ul class="detail-list" id="detailApplications"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section similar-products-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Similar Products</p>
+          <h2>Related export products you may need.</h2>
+        </div>
+        <div class="similar-products-grid" id="similarProductsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="index.html#hero" class="brand footer-brand"><span class="brand-mark">AG</span><span>Aurex Global</span></a>
+        <p>International import-export services for agricultural buyers, processors, and distribution partners.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="index.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#products">Products</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div>
+        <h3>Social</h3>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn">in</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="X">x</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">Copyright &copy; 2026 Aurex Global Trade. All rights reserved.</div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/919999999999?text=Hello%20Aurex%20Global%2C%20I%20would%20like%20to%20discuss%20an%20agricultural%20export%20requirement." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a9.9 9.9 0 0 0-8.6 14.8L2 22l5.4-1.4A10 10 0 1 0 12 2zm5.7 14.2c-.2.6-1.2 1.1-1.7 1.2-.5.1-1.1.2-3.3-.7-2.8-1.2-4.7-4-4.8-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.2.5-.3.8-.3h.6c.2 0 .5 0 .7.5l.9 2.1c.1.3.1.5 0 .7l-.5.8c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.1 1.4 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.5-.3.8-.2l2 .9c.3.2.6.3.7.5.1.1.1.5-.1 1z"/></svg>
+  </a>
+
+  <div class="modal" id="inquiryModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Close inquiry form">&times;</button>
+      <p class="eyebrow">Product Inquiry</p>
+      <h2 id="modalTitle">Request Product Details</h2>
+      <form>
+        <label for="productName">Selected Product</label>
+        <input type="text" id="productName" name="productName" readonly>
+        <label for="modalName">Name</label>
+        <input type="text" id="modalName" name="modalName" placeholder="Your name" required>
+        <label for="modalEmail">Email</label>
+        <input type="email" id="modalEmail" name="modalEmail" placeholder="you@company.com" required>
+        <label for="modalMessage">Requirement</label>
+        <textarea id="modalMessage" name="modalMessage" rows="4" placeholder="Quantity, destination, and expected timeline"></textarea>
+        <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="product-detail.js"></script>
+</body>
+</html>
