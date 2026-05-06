@@ -193,8 +193,21 @@ document.addEventListener("keydown", (event) => {
 document.querySelectorAll("form").forEach((form) => {
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+    
+    const formData = new FormData(form);
+    let messageText = "";
+    
+    if (form.querySelector("#productName")) {
+      messageText = `*New Product Inquiry*\n\n*Product:* ${formData.get("productName")}\n*Name:* ${formData.get("modalName")}\n*Email:* ${formData.get("modalEmail")}\n*Requirement:* ${formData.get("modalMessage")}`;
+    } else {
+      messageText = `*New Contact Inquiry*\n\n*Name:* ${formData.get("name")}\n*Email:* ${formData.get("email")}\n*Message:* ${formData.get("message")}`;
+    }
+    
+    const whatsappUrl = `https://wa.me/919484496241?text=${encodeURIComponent(messageText)}`;
+    window.open(whatsappUrl, "_blank");
+
     form.reset();
-    if (modal.classList.contains("active")) {
+    if (modal && modal.classList.contains("active")) {
       closeModal();
     }
   });
